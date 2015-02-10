@@ -1,4 +1,5 @@
 To use contextalise.js, first load the library into your page:
+<script src="http://rawgit.com/robmojosix/contextualise/master/contextualise.js"></script>
 
 
 
