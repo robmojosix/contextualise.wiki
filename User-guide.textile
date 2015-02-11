@@ -1,18 +1,2 @@
 To use contextalise.js, first load the library into your page:
 <script src="http://rawgit.com/robmojosix/contextualise/master/contextualise.js"></script>
-
-Basics:
-Wrap a contextualise tag around part of your story.
-<span class="contextualiseJS">my story</span>
-
-Add attributes to your contextualise tag:
-<span class="contextualiseJS" ATTRIBUTES_GO_HERE >my story</span>
-
-data-title='Title'
-data-subtitle='Subtitle'
-data-image='/image.jpg'
-data-type='donut'
-data-labels='["First label", "Second label"]'
-data-data='["1.4%", "30%"]'
-data-type='map'
-data-zoom='5'
